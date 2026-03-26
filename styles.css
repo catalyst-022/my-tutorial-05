@@ -58,11 +58,11 @@ p {
   background-color: #512b22;
 }
 .card1 {
-  background: #fff url(./images/sporty.png) center right/150px no-repeat;
+  background: #fff url(./sporty.png) center right/150px no-repeat;
 }
 .card2 {
-  background: #fff url(./images/casual.png) center right/150px no-repeat;
+  background: #fff url(./casual.png) center right/150px no-repeat;
 }
 .card3 {
-  background: #fff url(./images/formal.png) center right/150px no-repeat;
+  background: #fff url(./formal.png) center right/150px no-repeat;
 }
